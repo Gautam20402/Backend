@@ -8,10 +8,10 @@ __pycache__/
 # Database files
 *.db
 
-# Virtual environment (if you use later)
+# Virtual environment 
 venv/
 .env
 
-# VS Code / IDE
+# VS Code 
 .vscode/
 .idea/
