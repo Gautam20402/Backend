@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS files
+.DS_Store
+
+# Database files
+*.db
+
+# Virtual environment (if you use later)
+venv/
+.env
+
+# VS Code / IDE
+.vscode/
+.idea/
